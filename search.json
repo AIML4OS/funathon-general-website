@@ -1,26 +1,5 @@
 [
   {
-    "objectID": "restitutions.html",
-    "href": "restitutions.html",
-    "title": "Restitutions des sujets",
-    "section": "",
-    "text": "Quelques restitutions des sujets du 26 juin :"
-  },
-  {
-    "objectID": "subjects/subject1.html",
-    "href": "subjects/subject1.html",
-    "title": "Visualisation des émissions de CO2 de liaisons aériennes",
-    "section": "",
-    "text": "Visualiser les émissions de CO2 liées à une mesure de restriction de liaison aérienne relativement à des durées de trajets ferroviaires."
-  },
-  {
-    "objectID": "subjects/subject2.html",
-    "href": "subjects/subject2.html",
-    "title": "Un tableau de bord du trafic aérien avec R ou Python",
-    "section": "",
-    "text": "Amener, pas à pas, à la conception voire à la mise à disposition d’un tableau de bord du trafic aérien avec {{&lt; fa brands r-project &gt;}} ou {{&lt; fa brands python &gt;}}."
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About the funathon",
@@ -91,18 +70,32 @@
     "text": "How to register\nWe stronly encourage participants to register in teams of approximately 3 to 5 people (but participants may register individually if they really want to). We also recommend that you form a team with your colleagues and book a room where you can all work together in-person for the duration of the funathon.\nThe registration form is here."
   },
   {
-    "objectID": "replay.html",
-    "href": "replay.html",
-    "title": "Replay du 18/06",
-    "section": "",
-    "text": "Retour sur la session de présentation :\n\n\n\nAu programme :\n\nPrésentation du principe du Funathon (visio & échanges sur Tchap, sujets guidés…)\nPrésentation des sujets\nPrésentation du SSPCloud\nDémonstration Git via RStudio sur le SSPCloud"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "2026 AIML4OS funathon",
     "section": "",
     "text": "The 2026 funathon will take place on May 27th and 28th. If you want to learn more on the funathon, see here. If you want to register, see here.\n\nAll resources developed for the funathon are available on the Github AIML4OS webpage."
+  },
+  {
+    "objectID": "subjects/subject1.html",
+    "href": "subjects/subject1.html",
+    "title": "Visualisation des émissions de CO2 de liaisons aériennes",
+    "section": "",
+    "text": "Visualiser les émissions de CO2 liées à une mesure de restriction de liaison aérienne relativement à des durées de trajets ferroviaires."
+  },
+  {
+    "objectID": "subjects/subject2.html",
+    "href": "subjects/subject2.html",
+    "title": "Un tableau de bord du trafic aérien avec R ou Python",
+    "section": "",
+    "text": "Amener, pas à pas, à la conception voire à la mise à disposition d’un tableau de bord du trafic aérien avec {{&lt; fa brands r-project &gt;}} ou {{&lt; fa brands python &gt;}}."
+  },
+  {
+    "objectID": "subjects/subject3.html",
+    "href": "subjects/subject3.html",
+    "title": "Flightradar24",
+    "section": "",
+    "text": "Reconstruction de l’interface utilisateur de FlightRadar24 avec Python {{&lt; fa brands python &gt;}}."
   },
   {
     "objectID": "subjects/subject4.html",
@@ -112,10 +105,24 @@
     "text": "Découverte des enjeux du nettoyage de champs textuels et de l’analyse de sentiments à partir de données scrapées sur Trustpilot"
   },
   {
-    "objectID": "subjects/subject3.html",
-    "href": "subjects/subject3.html",
-    "title": "Flightradar24",
+    "objectID": "onboarding.html",
+    "href": "onboarding.html",
+    "title": "Onboarding",
     "section": "",
-    "text": "Reconstruction de l’interface utilisateur de FlightRadar24 avec Python {{&lt; fa brands python &gt;}}."
+    "text": "Here is the recording of the onboarding session held on May 22nd."
+  },
+  {
+    "objectID": "replay.html",
+    "href": "replay.html",
+    "title": "Replay du 18/06",
+    "section": "",
+    "text": "Retour sur la session de présentation :\n\n\n\nAu programme :\n\nPrésentation du principe du Funathon (visio & échanges sur Tchap, sujets guidés…)\nPrésentation des sujets\nPrésentation du SSPCloud\nDémonstration Git via RStudio sur le SSPCloud"
+  },
+  {
+    "objectID": "restitutions.html",
+    "href": "restitutions.html",
+    "title": "Restitutions des sujets",
+    "section": "",
+    "text": "Quelques restitutions des sujets du 26 juin :"
   }
 ]
