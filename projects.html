@@ -82,9 +82,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-github',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-github',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-image","listing-number","listing-github","listing-levels","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: [],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -171,6 +171,10 @@ window.Quarto = {
     <a class="nav-link active" href="./projects.html" aria-current="page"> 
 <span class="menu-text">Funathon projects</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./event_info.html"> 
+<span class="menu-text">Event Information</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -184,7 +188,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(0)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -236,193 +240,6 @@ window.Quarto = {
 </style>
 
 <div class="list grid quarto-listing-cols-2">
-
-  <div class="g-col-1" data-index="0" data-listing-file-modified-sort="1779809992802" data-listing-reading-time-sort="1" data-listing-word-count-sort="11">
-    <a href="https://aiml4os.github.io/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link"> <!-- Added custom-link class -->
-      </a><div class="quarto-grid-item card h-100 card-left"><a href="https://aiml4os.github.io/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-        
-          <p class="card-img-top">
-            <img src="./img/sujet1.png" class="thumbnail-image card-img" style="height: auto;" alt="">
-          </p>
-         
-        
-          </a><div class="card-body post-contents"><a href="https://aiml4os.github.io/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-            <h5 class="no-anchor card-title listing-title custom-link">Predicting housing prices</h5>
-            <div class="card-subtitle listing-subtitle custom-link"></div>
-
-            
-              <div class="card-text listing-description delink custom-link"><br> Predicting housing prices using standard machine learning algorithms with tabular data <br></div>
-            
-
-            
-              <br>
-              <div class="card-levels" style="margin-bottom: 1em;">
-                
-                  <span class="level-button level-debutant">Beginner</span>
-                
-                
-                  <span class="level-button level-intermediaire">Intermediate</span>
-                
-                
-              </div>
-            
-
-            
-            
-              <div class="card-attribution card-text-small justify">
-                <div class="listing-author"></div>
-                <div class="listing-date"></div>
-              </div>
-            
-            <style>
-              .listing-categories .listing-category .listing-href {
-                color: inherit; /* blue colors for links too */
-                text-decoration: inherit; /* no underline */
-              }
-            </style>
-            </a><div class="listing-categories" style="padding-top: 1em;"><a href="https://aiml4os.github.io/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-              
-                </a><div class="listing-category"><a href="https://aiml4os.github.io/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-                  </a><a class="listing-href" href="https://github.com/AIML4OS/funathon-project1" target="_blank" rel="noopener" style="font-size: 1.2rem;">Github <i class="fa-brands fa-github"></i></a>
-                </div>
-              
-              
-                <div class="listing-category">
-                  <a class="listing-href" href="https://aiml4os.github.io/funathon-project1/" target="_blank" rel="noopener" style="font-size: 1.2rem;">Website <i class="fa-brands fa-firefox-browser"></i></a>
-                </div>
-                          
-            </div>
-          </div>
-        
-      </div>
-     <!-- Added custom-link class -->
-  </div>
-
-  <div class="g-col-1" data-index="1" data-listing-file-modified-sort="1779809992802" data-listing-reading-time-sort="1" data-listing-word-count-sort="19">
-    <a href="https://aiml4os.github.io/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link"> <!-- Added custom-link class -->
-      </a><div class="quarto-grid-item card h-100 card-left"><a href="https://aiml4os.github.io/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-        
-          <p class="card-img-top">
-            <img src="./img/sujet2.png" class="thumbnail-image card-img" style="height: auto;" alt="">
-          </p>
-         
-        
-          </a><div class="card-body post-contents"><a href="https://aiml4os.github.io/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-            <h5 class="no-anchor card-title listing-title custom-link">Automatic coding for NACE classification</h5>
-            <div class="card-subtitle listing-subtitle custom-link"></div>
-
-            
-              <div class="card-text listing-description delink custom-link"><br> Automatic coding of free texts describing economic activities in the NACE classification using deep learning and retrieval-augmented generation (RAG). <br></div>
-            
-
-            
-              <br>
-              <div class="card-levels" style="margin-bottom: 1em;">
-                
-                  <span class="level-button level-debutant">Beginner</span>
-                
-                
-                  <span class="level-button level-intermediaire">Intermediate</span>
-                
-                
-                  <span class="level-button level-expert">Expert</span>
-                
-              </div>
-            
-
-            
-            
-              <div class="card-attribution card-text-small justify">
-                <div class="listing-author"></div>
-                <div class="listing-date"></div>
-              </div>
-            
-            <style>
-              .listing-categories .listing-category .listing-href {
-                color: inherit; /* blue colors for links too */
-                text-decoration: inherit; /* no underline */
-              }
-            </style>
-            </a><div class="listing-categories" style="padding-top: 1em;"><a href="https://aiml4os.github.io/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-              
-                </a><div class="listing-category"><a href="https://aiml4os.github.io/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-                  </a><a class="listing-href" href="https://github.com/AIML4OS/funathon-project2" target="_blank" rel="noopener" style="font-size: 1.2rem;">Github <i class="fa-brands fa-github"></i></a>
-                </div>
-              
-              
-                <div class="listing-category">
-                  <a class="listing-href" href="https://aiml4os.github.io/funathon-project2/" target="_blank" rel="noopener" style="font-size: 1.2rem;">Website <i class="fa-brands fa-firefox-browser"></i></a>
-                </div>
-                          
-            </div>
-          </div>
-        
-      </div>
-     <!-- Added custom-link class -->
-  </div>
-
-  <div class="g-col-1" data-index="2" data-listing-file-modified-sort="1779809992802" data-listing-reading-time-sort="1" data-listing-word-count-sort="9">
-    <a href="https://aiml4os.github.io/funathon-project3/" target="_blank" rel="noopener" class="grid-item-link custom-link"> <!-- Added custom-link class -->
-      </a><div class="quarto-grid-item card h-100 card-left"><a href="https://aiml4os.github.io/funathon-project3/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-        
-          <p class="card-img-top">
-            <img src="./img/sujet3.png" class="thumbnail-image card-img" style="height: auto;" alt="">
-          </p>
-         
-        
-          </a><div class="card-body post-contents"><a href="https://aiml4os.github.io/funathon-project3/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-            <h5 class="no-anchor card-title listing-title custom-link">Satellite Image Segmentation with Deep Learning</h5>
-            <div class="card-subtitle listing-subtitle custom-link"></div>
-
-            
-              <div class="card-text listing-description delink custom-link"><br> End-to-end information extraction from satellite imagery using deep learning <br></div>
-            
-
-            
-              <br>
-              <div class="card-levels" style="margin-bottom: 1em;">
-                
-                  <span class="level-button level-debutant">Beginner</span>
-                
-                
-                  <span class="level-button level-intermediaire">Intermediate</span>
-                
-                
-                  <span class="level-button level-expert">Expert</span>
-                
-              </div>
-            
-
-            
-            
-              <div class="card-attribution card-text-small justify">
-                <div class="listing-author"></div>
-                <div class="listing-date"></div>
-              </div>
-            
-            <style>
-              .listing-categories .listing-category .listing-href {
-                color: inherit; /* blue colors for links too */
-                text-decoration: inherit; /* no underline */
-              }
-            </style>
-            </a><div class="listing-categories" style="padding-top: 1em;"><a href="https://aiml4os.github.io/funathon-project3/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-              
-                </a><div class="listing-category"><a href="https://aiml4os.github.io/funathon-project3/" target="_blank" rel="noopener" class="grid-item-link custom-link">
-                  </a><a class="listing-href" href="https://github.com/AIML4OS/funathon-project3" target="_blank" rel="noopener" style="font-size: 1.2rem;">Github <i class="fa-brands fa-github"></i></a>
-                </div>
-              
-              
-                <div class="listing-category">
-                  <a class="listing-href" href="https://aiml4os.github.io/funathon-project3/" target="_blank" rel="noopener" style="font-size: 1.2rem;">Website <i class="fa-brands fa-firefox-browser"></i></a>
-                </div>
-                          
-            </div>
-          </div>
-        
-      </div>
-     <!-- Added custom-link class -->
-  </div>
 
 </div>
 

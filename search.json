@@ -1,5 +1,54 @@
 [
   {
+    "objectID": "event_info.html",
+    "href": "event_info.html",
+    "title": "Event Information",
+    "section": "",
+    "text": "As a reminder from the introductory slides, to participate in the funathon you will need:\n\nA GitHub account and an SSPCloud account (datalab.sspcloud.fr);\nA good internet connection and access to Zoom.\n\nSome familiarity with Python and Git (git clone, git pull, git push) is useful but not mandatory. Detailed solutions are included in each project so that no one gets stuck.\n\n\n\n\n\n\nImportant\n\n\n\nSSPCloud services are ephemeral. Make sure to save your code on GitHub/GitLab and your data on MinIO to avoid losing your work once the funathon is over."
+  },
+  {
+    "objectID": "event_info.html#technical-requirements",
+    "href": "event_info.html#technical-requirements",
+    "title": "Event Information",
+    "section": "",
+    "text": "As a reminder from the introductory slides, to participate in the funathon you will need:\n\nA GitHub account and an SSPCloud account (datalab.sspcloud.fr);\nA good internet connection and access to Zoom.\n\nSome familiarity with Python and Git (git clone, git pull, git push) is useful but not mandatory. Detailed solutions are included in each project so that no one gets stuck.\n\n\n\n\n\n\nImportant\n\n\n\nSSPCloud services are ephemeral. Make sure to save your code on GitHub/GitLab and your data on MinIO to avoid losing your work once the funathon is over."
+  },
+  {
+    "objectID": "event_info.html#event-organization",
+    "href": "event_info.html#event-organization",
+    "title": "Event Information",
+    "section": "Event Organization",
+    "text": "Event Organization\nThis event will be held online via Zoom. The link to connect is =&gt; here &lt;=. The same Zoom link will be used for both days.\nTechnical support will be available from 9:30am to 5:30pm Paris summer time (UTC+2/CEST) on both days - even if Paris is experiencing one of its most severe and earliest-ever heatwaves (thanks global warming 🌡️)."
+  },
+  {
+    "objectID": "event_info.html#break-out-rooms",
+    "href": "event_info.html#break-out-rooms",
+    "title": "Event Information",
+    "section": "Break-Out Rooms",
+    "text": "Break-Out Rooms\nThree break-out rooms will be available, one for each subject.\nAfter the introductory statement, please join the break-out room corresponding to the subject you are working on. You’ll be able to navigate freely between the main room and break-out rooms."
+  },
+  {
+    "objectID": "event_info.html#need-help",
+    "href": "event_info.html#need-help",
+    "title": "Event Information",
+    "section": "Need Help?",
+    "text": "Need Help?\nIf you encounter any issue during the event, please raise it directly in the break-out room of the subject you are working on. Two staff members will be assigned to each topic and will be available to assist you there.\nPlease refer to the onboarding session before asking for the staff if you need assistance with setting up your SSPCloud or GitHub account.\nIf your issue requires more dedicated support, a staff member may invite you to a separate dedicated break-out room to help you resolve it.\nWe also encourage participants to help each other - feel free to reach out to fellow participants in your break-out room if you think they can assist! There are many participants and a limited number of (🫀physical, not AI 🤖) hands to help you out."
+  },
+  {
+    "objectID": "onboarding.html",
+    "href": "onboarding.html",
+    "title": "Onboarding",
+    "section": "",
+    "text": "Here is the recording of the onboarding session held on May 22nd."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "2026 AIML4OS funathon",
+    "section": "",
+    "text": "The 2026 funathon will take place on May 27th and 28th. If you want to learn more on the funathon, see here.\nThe participant limit for the event has been reached. Registrations are now closed.\n\nAll resources developed for the funathon are available on the Github AIML4OS webpage (scroll down to the search bar)."
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About the funathon",
@@ -53,76 +102,6 @@
     "href": "projects.html",
     "title": "Funathon projects",
     "section": "",
-    "text": "Predicting housing prices\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n  \n     \n      \n        \n          \n            \n          \n         \n        \n          \n            Automatic coding for NACE classification\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n                  Expert\n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n  \n     \n      \n        \n          \n            \n          \n         \n        \n          \n            Satellite Image Segmentation with Deep Learning\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n                  Expert\n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "replay.html",
-    "href": "replay.html",
-    "title": "Replay du 18/06",
-    "section": "",
-    "text": "Retour sur la session de présentation :\n\n\n\nAu programme :\n\nPrésentation du principe du Funathon (visio & échanges sur Tchap, sujets guidés…)\nPrésentation des sujets\nPrésentation du SSPCloud\nDémonstration Git via RStudio sur le SSPCloud"
-  },
-  {
-    "objectID": "onboarding.html",
-    "href": "onboarding.html",
-    "title": "Onboarding",
-    "section": "",
-    "text": "Here is the recording of the onboarding session held on May 22nd."
-  },
-  {
-    "objectID": "subjects/subject2.html",
-    "href": "subjects/subject2.html",
-    "title": "Automatic coding for NACE classification",
-    "section": "",
-    "text": "Automatic coding of free texts describing economic activities in the NACE classification using deep learning and retrieval-augmented generation (RAG)."
-  },
-  {
-    "objectID": "subjects/subject3.html",
-    "href": "subjects/subject3.html",
-    "title": "Satellite Image Segmentation with Deep Learning",
-    "section": "",
-    "text": "End-to-end information extraction from satellite imagery using deep learning"
-  },
-  {
-    "objectID": "subjects/subject1.html",
-    "href": "subjects/subject1.html",
-    "title": "Predicting housing prices",
-    "section": "",
-    "text": "Predicting housing prices using standard machine learning algorithms with tabular data"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "2026 AIML4OS funathon",
-    "section": "",
-    "text": "The 2026 funathon will take place on May 27th and 28th. If you want to learn more on the funathon, see here. If you want to register, see here.\n\nAll resources developed for the funathon are available on the Github AIML4OS webpage."
-  },
-  {
-    "objectID": "registration.html",
-    "href": "registration.html",
-    "title": "Registration",
-    "section": "",
-    "text": "Registration to the AIML4OS funathon is compulsory. The registration process takes place in two steps:\n\nFirst, participants register following the registration link;\nSecond, organizers will send an email to participants confirming your registration (around May 15th)."
-  },
-  {
-    "objectID": "registration.html#registration-process",
-    "href": "registration.html#registration-process",
-    "title": "Registration",
-    "section": "",
-    "text": "Registration to the AIML4OS funathon is compulsory. The registration process takes place in two steps:\n\nFirst, participants register following the registration link;\nSecond, organizers will send an email to participants confirming your registration (around May 15th)."
-  },
-  {
-    "objectID": "registration.html#how-to-register",
-    "href": "registration.html#how-to-register",
-    "title": "Registration",
-    "section": "How to register",
-    "text": "How to register\nWe stronly encourage participants to register in teams of approximately 3 to 5 people (but participants may register individually if they really want to). We also recommend that you form a team with your colleagues and book a room where you can all work together in-person for the duration of the funathon.\nThe registration form is here."
-  },
-  {
-    "objectID": "restitutions.html",
-    "href": "restitutions.html",
-    "title": "Restitutions des sujets",
-    "section": "",
-    "text": "Quelques restitutions des sujets du 26 juin :"
+    "text": "No matching items"
   }
 ]
