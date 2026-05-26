@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Analyse textuelle de commentaires clients – 2026 AIML4OS Funathon</title>
+<title>Funathon projects – 2026 AIML4OS Funathon</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,23 +26,25 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3e7735b7b22659e5fa437aca0bb49075.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-3e7735b7b22659e5fa437aca0bb49075.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -70,7 +72,65 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-sample-listings .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title','listing-github',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-image","listing-number","listing-github","listing-levels","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-sample-listings'] = new List('listing-sample-listings', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -81,7 +141,7 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../index.html">
+    <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">2026 AIML4OS Funathon</span>
     </a>
   </div>
@@ -92,11 +152,11 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../about.html"> 
+    <a class="nav-link" href="./about.html"> 
 <span class="menu-text">About the funathon</span></a>
   </li>  
   <li class="nav-item">
@@ -104,8 +164,12 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Introductory slides</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../onboarding.html"> 
+    <a class="nav-link" href="./onboarding.html"> 
 <span class="menu-text">Onboarding</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./projects.html" aria-current="page"> 
+<span class="menu-text">Funathon projects</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -118,15 +182,15 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    </div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Analyse textuelle de commentaires clients</h1>
+<h1 class="title">Funathon projects</h1>
 </div>
 
 
@@ -143,7 +207,229 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><br> Découverte des enjeux du nettoyage de champs textuels et de l’analyse de sentiments à partir de données scrapées sur Trustpilot <br></p>
+<div id="listing-sample-listings" class="quarto-listing quarto-listing-container-custom">
+
+<link href="./assets/css/all.css" rel="stylesheet">
+
+<style>
+  .custom-link {
+    color: inherit; /* Use the current color, which is likely black */
+    text-decoration: none; /* Remove underline */
+  }
+  .level-button {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    margin-right: 5px;
+  }
+  .level-debutant {
+    background-color: green;
+  }
+  .level-intermediaire {
+    background-color: yellow;
+    color: black; /* Black text on yellow background for better contrast */
+  }
+  .level-expert {
+    background-color: red;
+  }
+</style>
+
+<div class="list grid quarto-listing-cols-2">
+
+  <div class="g-col-1" data-index="0" data-listing-file-modified-sort="1779807707427" data-listing-reading-time-sort="1" data-listing-word-count-sort="11">
+    <a href="https://github.com/AIML4OS/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link"> <!-- Added custom-link class -->
+      </a><div class="quarto-grid-item card h-100 card-left"><a href="https://github.com/AIML4OS/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+        
+          <p class="card-img-top">
+            <img src="./img/sujet1.png" class="thumbnail-image card-img" style="height: auto;" alt="">
+          </p>
+         
+        
+          </a><div class="card-body post-contents"><a href="https://github.com/AIML4OS/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+            <h5 class="no-anchor card-title listing-title custom-link">Predicting housing prices</h5>
+            <div class="card-subtitle listing-subtitle custom-link"></div>
+
+            
+              <div class="card-text listing-description delink custom-link"><br> Predicting housing prices using standard machine learning algorithms with tabular data <br></div>
+            
+
+            
+              <br>
+              <div class="card-levels" style="margin-bottom: 1em;">
+                
+                  <span class="level-button level-debutant">Débutant</span>
+                
+                
+                  <span class="level-button level-intermediaire">Intermédiaire</span>
+                
+                
+              </div>
+            
+
+            
+            
+              <div class="card-attribution card-text-small justify">
+                <div class="listing-author"></div>
+                <div class="listing-date"></div>
+              </div>
+            
+            <style>
+              .listing-categories .listing-category .listing-href {
+                color: inherit; /* blue colors for links too */
+                text-decoration: inherit; /* no underline */
+              }
+            </style>
+            </a><div class="listing-categories" style="padding-top: 1em;"><a href="https://github.com/AIML4OS/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+              
+                </a><div class="listing-category"><a href="https://github.com/AIML4OS/funathon-project1/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+                  </a><a class="listing-href" href="https://github.com/AIML4OS/funathon-project1" target="_blank" rel="noopener">Github <i class="fa-brands fa-github"></i></a>
+                </div>
+              
+              
+                <div class="listing-category">
+                  <a class="listing-href" href="https://github.com/AIML4OS/funathon-project1/" target="_blank" rel="noopener">Website <i class="fa-brands fa-firefox-browser"></i></a>
+                </div>
+                          
+            </div>
+          </div>
+        
+      </div>
+     <!-- Added custom-link class -->
+  </div>
+
+  <div class="g-col-1" data-index="1" data-listing-file-modified-sort="1779807707428" data-listing-reading-time-sort="1" data-listing-word-count-sort="19">
+    <a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link"> <!-- Added custom-link class -->
+      </a><div class="quarto-grid-item card h-100 card-left"><a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+        
+          <p class="card-img-top">
+            <img src="./img/sujet2.png" class="thumbnail-image card-img" style="height: auto;" alt="">
+          </p>
+         
+        
+          </a><div class="card-body post-contents"><a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+            <h5 class="no-anchor card-title listing-title custom-link">Automatic coding for NACE classification</h5>
+            <div class="card-subtitle listing-subtitle custom-link"></div>
+
+            
+              <div class="card-text listing-description delink custom-link"><br> Automatic coding of free texts describing economic activities in the NACE classification using deep learning and retrieval-augmented generation (RAG). <br></div>
+            
+
+            
+              <br>
+              <div class="card-levels" style="margin-bottom: 1em;">
+                
+                  <span class="level-button level-debutant">Débutant</span>
+                
+                
+                  <span class="level-button level-intermediaire">Intermédiaire</span>
+                
+                
+                  <span class="level-button level-expert">Expert</span>
+                
+              </div>
+            
+
+            
+            
+              <div class="card-attribution card-text-small justify">
+                <div class="listing-author"></div>
+                <div class="listing-date"></div>
+              </div>
+            
+            <style>
+              .listing-categories .listing-category .listing-href {
+                color: inherit; /* blue colors for links too */
+                text-decoration: inherit; /* no underline */
+              }
+            </style>
+            </a><div class="listing-categories" style="padding-top: 1em;"><a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+              
+                </a><div class="listing-category"><a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+                  </a><a class="listing-href" href="https://github.com/AIML4OS/funathon-project2" target="_blank" rel="noopener">Github <i class="fa-brands fa-github"></i></a>
+                </div>
+              
+              
+                <div class="listing-category">
+                  <a class="listing-href" href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener">Website <i class="fa-brands fa-firefox-browser"></i></a>
+                </div>
+                          
+            </div>
+          </div>
+        
+      </div>
+     <!-- Added custom-link class -->
+  </div>
+
+  <div class="g-col-1" data-index="2" data-listing-file-modified-sort="1779807707428" data-listing-reading-time-sort="1" data-listing-word-count-sort="13">
+    <a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link"> <!-- Added custom-link class -->
+      </a><div class="quarto-grid-item card h-100 card-left"><a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+        
+          <p class="card-img-top">
+            <img src="./img/sujet3.png" class="thumbnail-image card-img" style="height: auto;" alt="">
+          </p>
+         
+        
+          </a><div class="card-body post-contents"><a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+            <h5 class="no-anchor card-title listing-title custom-link">Satellite Image Segmentation with Deep Learning</h5>
+            <div class="card-subtitle listing-subtitle custom-link"></div>
+
+            
+              <div class="card-text listing-description delink custom-link"><br> Reconstruction de l’interface utilisateur de FlightRadar24 avec Python {{&lt; fa brands python &gt;}}. <br></div>
+            
+
+            
+              <br>
+              <div class="card-levels" style="margin-bottom: 1em;">
+                
+                  <span class="level-button level-debutant">Débutant</span>
+                
+                
+                  <span class="level-button level-intermediaire">Intermédiaire</span>
+                
+                
+                  <span class="level-button level-expert">Expert</span>
+                
+              </div>
+            
+
+            
+            
+              <div class="card-attribution card-text-small justify">
+                <div class="listing-author"></div>
+                <div class="listing-date"></div>
+              </div>
+            
+            <style>
+              .listing-categories .listing-category .listing-href {
+                color: inherit; /* blue colors for links too */
+                text-decoration: inherit; /* no underline */
+              }
+            </style>
+            </a><div class="listing-categories" style="padding-top: 1em;"><a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+              
+                </a><div class="listing-category"><a href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener" class="grid-item-link custom-link">
+                  </a><a class="listing-href" href="https://github.com/AIML4OS/funathon-project2" target="_blank" rel="noopener">Github <i class="fa-brands fa-github"></i></a>
+                </div>
+              
+              
+                <div class="listing-category">
+                  <a class="listing-href" href="https://github.com/AIML4OS/funathon-project2/" target="_blank" rel="noopener">Website <i class="fa-brands fa-firefox-browser"></i></a>
+                </div>
+                          
+            </div>
+          </div>
+        
+      </div>
+     <!-- Added custom-link class -->
+  </div>
+
+</div>
+
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p><br></p>
+
 
 
 
@@ -221,7 +507,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/AIML4OS\.github\.io\/funathon-general-website\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
