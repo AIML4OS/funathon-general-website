@@ -1,23 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://AIML4OS.github.io/funathon-general-website/event_info.html</loc>
-    <lastmod>2026-05-26T16:34:57.689Z</lastmod>
-  </url>
-  <url>
-    <loc>https://AIML4OS.github.io/funathon-general-website/onboarding.html</loc>
-    <lastmod>2026-05-26T16:34:57.707Z</lastmod>
-  </url>
-  <url>
-    <loc>https://AIML4OS.github.io/funathon-general-website/index.html</loc>
-    <lastmod>2026-05-26T16:34:57.707Z</lastmod>
-  </url>
-  <url>
     <loc>https://AIML4OS.github.io/funathon-general-website/about.html</loc>
-    <lastmod>2026-05-26T16:34:57.684Z</lastmod>
+    <lastmod>2026-05-26T16:37:53.807Z</lastmod>
   </url>
   <url>
     <loc>https://AIML4OS.github.io/funathon-general-website/projects.html</loc>
-    <lastmod>2026-05-26T16:34:57.707Z</lastmod>
+    <lastmod>2026-05-26T16:37:53.830Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AIML4OS.github.io/funathon-general-website/replay.html</loc>
+    <lastmod>2026-05-26T16:37:53.830Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AIML4OS.github.io/funathon-general-website/onboarding.html</loc>
+    <lastmod>2026-05-26T16:37:53.830Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AIML4OS.github.io/funathon-general-website/subjects/subject2.html</loc>
+    <lastmod>2026-05-26T16:37:53.831Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AIML4OS.github.io/funathon-general-website/subjects/subject3.html</loc>
+    <lastmod>2026-05-26T16:37:53.831Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AIML4OS.github.io/funathon-general-website/subjects/subject1.html</loc>
+    <lastmod>2026-05-26T16:37:53.830Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AIML4OS.github.io/funathon-general-website/index.html</loc>
+    <lastmod>2026-05-26T16:37:53.830Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AIML4OS.github.io/funathon-general-website/event_info.html</loc>
+    <lastmod>2026-05-26T16:37:53.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://AIML4OS.github.io/funathon-general-website/restitutions.html</loc>
+    <lastmod>2026-05-26T16:37:53.830Z</lastmod>
   </url>
 </urlset>
