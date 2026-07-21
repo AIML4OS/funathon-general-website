@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "restitutions.html",
+    "href": "restitutions.html",
+    "title": "Restitutions des sujets",
+    "section": "",
+    "text": "Quelques restitutions des sujets du 26 juin :"
+  },
+  {
+    "objectID": "onboarding.html",
+    "href": "onboarding.html",
+    "title": "Onboarding",
+    "section": "",
+    "text": "Here is the recording of the onboarding session held on May 22nd."
+  },
+  {
+    "objectID": "subjects/subject2.html",
+    "href": "subjects/subject2.html",
+    "title": "Automatic coding for NACE classification",
+    "section": "",
+    "text": "Automatic coding of free texts describing economic activities in the NACE classification using deep learning and retrieval-augmented generation (RAG)."
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About the funathon",
@@ -49,13 +70,6 @@
     "text": "Frequently Asked Questions\n\nCan teams consist of employees from different departments or even different countries?\nYour team can include any person you want to work with. However, the organizers strongly recommend that you form a team with colleagues that work in the same place as you, and that you book a room where you can all work together in-person for the duration of the funathon, because it’s more fun to work directly with colleagues.\n\n\nIs it possible to participate solo as an individual contributor?\nYou can participate on your own if you really want to. However, the organizers strongly recommend that you participate in teams, because it’s more fun and you can do more in two days.\n\n\nWill I be required to present the results of my work after the funathon?\nNo, you will not be required to present the results of your work at the end of the funathon. The funathon is not a competition or an exam, it is an opportunity to learn and discover new things.\n\n\nWill technical support be available during the event?\nYes, the organizers will provide online technical support over the two days.\n\n\nWhat are the technical requirements?\nThere are two sorts of requirements:\n\nYou must have an Github account and an SSPCloud account. In case you do not have them yet, creating these acounts takes less than 5 minutes.\nSome prior knowledge of Git and Python is clearly preferable, but not absolutely necessary.\n\n\n\nI am familiar with Python but have no experience with Git. Will this be a barrier to participation?\nSome prior knowledge of Git is useful, but not absolutely necessary, in particular if you participate with colleagues who already know Git.\n\n\nDo I have to strictly follow the provided task instructions, or can I modify them freely?\nYou can do whatever you want with the funathon projects. If you are a complete beginner in AI and ML, we recommend that you follow the instructions and try to answer the questions. If you are already proficient in AI and ML, you can modify the project in any way you want.\n\n\nCan I work on my local machine, or am I required to use a dedicated platform?\nThe funathon projects are expected to be run on SSP Cloud, and organizers will offer technical support on SSP Cloud. This being said, you are free to run the projects on your local machine, but organizers will not provide technical support if you run into problems.\n\n\nAm I allowed to use my own data during the event?\nYes, you are free to use your own data, as long as it is open data, because no confidential data is allowed on SSP Cloud. This being said, using your own data is likely to require some modifications in the projects, and organizers may not be able to provide technical support."
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Funathon projects",
-    "section": "",
-    "text": "Predicting housing prices\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n  \n     \n      \n        \n          \n            \n          \n         \n        \n          \n            Automatic coding for NACE classification\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n                  Expert\n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n  \n     \n      \n        \n          \n            \n          \n         \n        \n          \n            Satellite Image Segmentation with Deep Learning\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n                  Expert\n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n\n\nNo matching items"
-  },
-  {
     "objectID": "replay.html",
     "href": "replay.html",
     "title": "Replay du 18/06",
@@ -63,39 +77,11 @@
     "text": "Retour sur la session de présentation :\n\n\n\nAu programme :\n\nPrésentation du principe du Funathon (visio & échanges sur Tchap, sujets guidés…)\nPrésentation des sujets\nPrésentation du SSPCloud\nDémonstration Git via RStudio sur le SSPCloud"
   },
   {
-    "objectID": "onboarding.html",
-    "href": "onboarding.html",
-    "title": "Onboarding",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Funathon projects",
     "section": "",
-    "text": "Here is the recording of the onboarding session held on May 22nd."
-  },
-  {
-    "objectID": "subjects/subject2.html",
-    "href": "subjects/subject2.html",
-    "title": "Automatic coding for NACE classification",
-    "section": "",
-    "text": "Automatic coding of free texts describing economic activities in the NACE classification using deep learning and retrieval-augmented generation (RAG)."
-  },
-  {
-    "objectID": "subjects/subject3.html",
-    "href": "subjects/subject3.html",
-    "title": "Satellite Image Segmentation with Deep Learning",
-    "section": "",
-    "text": "End-to-end information extraction from satellite imagery using deep learning."
-  },
-  {
-    "objectID": "subjects/subject1.html",
-    "href": "subjects/subject1.html",
-    "title": "Predicting housing prices",
-    "section": "",
-    "text": "Predicting housing prices using standard machine learning algorithms with tabular data."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "2026 AIML4OS funathon",
-    "section": "",
-    "text": "The 2026 funathon will take place on May 27th and 28th. If you want to learn more on the funathon, see here.\nThe participant limit for the event has been reached. Registrations are now closed.\n\nAll resources developed for the funathon are available on the Github AIML4OS webpage (scroll down to the search bar)."
+    "text": "Predicting housing prices\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n  \n     \n      \n        \n          \n            \n          \n         \n        \n          \n            Automatic coding for NACE classification\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n                  Expert\n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n  \n     \n      \n        \n          \n            \n          \n         \n        \n          \n            Satellite Image Segmentation with Deep Learning\n            \n\n            \n              \n            \n\n            \n              \n              \n                \n                  Beginner\n                \n                \n                  Intermediate\n                \n                \n                  Expert\n                \n              \n            \n\n            \n            \n              \n                \n                \n              \n            \n            \n            \n              \n                \n                  Github \n                \n              \n              \n                \n                  Website \n                \n                          \n            \n          \n        \n      \n     \n  \n\n\n\nNo matching items"
   },
   {
     "objectID": "event_info.html",
@@ -133,10 +119,24 @@
     "text": "Need Help?\nIf you encounter any issue during the event, please raise it directly in the break-out room of the subject you are working on. Two staff members will be assigned to each topic and will be available to assist you there.\nPlease refer to the onboarding session before asking for the staff if you need assistance with setting up your SSPCloud or GitHub account.\nIf your issue requires more dedicated support, a staff member may invite you to a separate dedicated break-out room to help you resolve it.\nWe also encourage participants to help each other - feel free to reach out to fellow participants in your break-out room if you think they can assist! There are many participants and a limited number of (🫀physical, not AI 🤖) hands to help you out."
   },
   {
-    "objectID": "restitutions.html",
-    "href": "restitutions.html",
-    "title": "Restitutions des sujets",
+    "objectID": "subjects/subject1.html",
+    "href": "subjects/subject1.html",
+    "title": "Predicting housing prices",
     "section": "",
-    "text": "Quelques restitutions des sujets du 26 juin :"
+    "text": "Predicting housing prices using standard machine learning algorithms with tabular data."
+  },
+  {
+    "objectID": "subjects/subject3.html",
+    "href": "subjects/subject3.html",
+    "title": "Satellite Image Segmentation with Deep Learning",
+    "section": "",
+    "text": "End-to-end information extraction from satellite imagery using deep learning."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "2026 AIML4OS funathon",
+    "section": "",
+    "text": "Presentation\nThe 2026 funathon will take place on May 27th and 28th. If you want to learn more on the funathon, see here.\nThe participant limit for the event has been reached. Registrations are now closed.\n\nAll resources developed for the funathon are available on the Github AIML4OS webpage (scroll down to the search bar).\n\n\nFeedback\nA feedback from the funathon has been given at the 2026 Quality Conference : - see details of session 21 where the topic was discussed; - and the presentation."
   }
 ]
